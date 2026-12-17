@@ -5,7 +5,7 @@
   <p><a href="https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup.exe"><strong>Скачать актуальную Floria</strong></a>　·　<a href="https://github.com/BellienSystem/Floria-Browser">Официальная страница</a>　·　<a href="https://github.com/BellienSystem/Floria-Browser/releases">Все выпуски</a></p>
 </div>
 
-> При первом обычном запуске после загрузки системы Floria открывает [brokkeccdev](https://t.me/brokkeccdev) и [Brokkecc](https://t.me/Brokkecc). Чтобы отключить это, снимите флажок «Открывать каналы Brokke при первом запуске после включения ПК» в настройках Floria.
+> При каждом обычном запуске открывается [Floria Browser](https://t.me/floriabrowser). Для канала есть отдельный переключатель в настройках. При первом обычном запуске после загрузки системы Floria открывает [brokkeccdev](https://t.me/brokkeccdev) и [Brokkecc](https://t.me/Brokkecc). Чтобы отключить это, снимите флажок «Открывать каналы Brokke при первом запуске после включения ПК» в настройках Floria.
 
 ## Linux x86_64
 
@@ -13,7 +13,9 @@
 
 ## Windows x64
 
-**Floria 1.0 · сборка 4.** Если у вас предыдущая сборка 1.0, закройте браузер и запустите [установщик](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup.exe) в прежней папке установки. Со сборки 4 проверка в настройках учитывает номер сборки.
+[Скачать автономный установщик для Windows 10 и 11 x64](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup-Offline.exe). Внутри уже есть движок. Установка работает без интернета и tar.exe. На Windows 10 запуск отдельно не проверялся.
+
+**Floria 1.0 · сборка 5.** Если у вас сборка 1–3 версии 1.0, закройте браузер и запустите [установщик](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup.exe) в прежней папке установки. Со сборки 4 проверка в настройках учитывает номер сборки.
 
 **Floria 1.0 на Gecko.** Откройте настройки браузера, выберите «Обновления» и нажмите «Проверить обновления». Перед скачиванием можно прочитать описание выпуска.
 
