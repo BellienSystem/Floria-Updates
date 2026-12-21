@@ -15,7 +15,7 @@
 
 [Скачать автономный установщик для Windows 10 и 11 x64](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup-Offline.exe). Внутри уже есть движок. Установка работает без интернета и tar.exe. На Windows 10 запуск отдельно не проверялся.
 
-**Floria 1.0 · сборка 5.** Если у вас сборка 1–3 версии 1.0, закройте браузер и запустите [установщик](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup.exe) в прежней папке установки. Со сборки 4 проверка в настройках учитывает номер сборки.
+**Floria 1.0 · сборка 6.** Если у вас сборка 1–3 версии 1.0, закройте браузер и запустите [установщик](https://github.com/BellienSystem/Floria-Browser/releases/latest/download/FloriaSetup.exe) в прежней папке установки. Со сборки 4 проверка в настройках учитывает номер сборки.
 
 **Floria 1.0 на Gecko.** Откройте настройки браузера, выберите «Обновления» и нажмите «Проверить обновления». Перед скачиванием можно прочитать описание выпуска.
 
